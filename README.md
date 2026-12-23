@@ -1,1 +1,1 @@
-# My First Git project
+I am learning Git and GitHub.
